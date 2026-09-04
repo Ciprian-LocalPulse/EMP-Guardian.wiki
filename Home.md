@@ -35,3 +35,7 @@ flowchart LR
     F --> G
     G --> H[Glossary / FAQ]
 ```
+<<<<<<< HEAD
+=======
+
+>>>>>>> 47c6d99deb870383c42a7c3319a5d4d04f603671
